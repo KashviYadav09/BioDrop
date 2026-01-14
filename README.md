@@ -194,6 +194,21 @@ Here are some testimonials from individuals who have used BioDrop:-
 
 <!-- Testimonials ENDs Here -->
 
+<!-- Section 4 -->
+
+### Kashvi Yadav
+
+<p align="center">
+  <img src="https://github.com/KashviYadav09.png" alt="Kashvi Yadav" width="200" height="200">
+</p>
+
+> "Contributing to BioDrop has been a great experience. I was able to explore the code, fix issues, and see the impact of my contributions in real time. This project is amazing for anyone wanting to grow their skills while being part of an open source community."
+
+- **Name :** Kashvi Yadav
+- **Bio :** Full Stack Developer | Open Source Enthusiast
+- **Username :** <strong><a href="https://biodrop.io/KashviYadav09">Kashvi Yadav</a></strong>
+
+
 ## GitHub Accelerator
 
 BioDrop was accepted into the GitHub Accelerator program...

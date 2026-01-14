@@ -231,6 +231,7 @@ export default function Home({
         />
       </div>
 
+      {/* ================= IMAGE FIXED HERE ================= */}
       <div className="bg-primary-low dark:bg-dark-2">
         <div className="mx-auto max-w-7xl py-16 px-4 sm:px-6 lg:px-8">
           <div className="overflow-hidden rounded-lg bg-primary-high shadow-xl lg:grid lg:grid-cols-2 lg:gap-4">
@@ -246,12 +247,12 @@ export default function Home({
             <Image
               src="https://user-images.githubusercontent.com/109926117/234534981-9db096eb-dc79-4310-a7a6-e7fd46799dff.png"
               alt="BioDrop screenshot of statistics"
-              width="600"
-              height="300"
+              className="w-full max-w-[600px] h-auto mx-auto"
             />
           </div>
         </div>
       </div>
+      {/* ================= END IMAGE FIX ================= */}
 
       <CallToAction
         title="Ready to dive in?"
